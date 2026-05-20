@@ -1,0 +1,206 @@
+/* RESET */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(
+        160deg,
+        #0f172a 0%,
+        #1e293b 25%,
+        #312e81 60%,
+        #2563eb 100%
+    );
+
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+/* ENCABEZADO */
+
+.encabezado{
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+.encabezado h1{
+
+    font-size: 50px;
+
+    color: #ffd6ff;
+
+    margin-bottom: 10px;
+
+    text-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.subtitulo{
+
+    color: #f1f5f9;
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+}
+
+/* BUSCADOR */
+
+#search{
+
+    width: 60%;
+
+    max-width: 600px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 40px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    background: white;
+
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.25);
+
+    transition: 0.3s;
+}
+
+#search:focus{
+
+    transform: scale(1.02);
+
+    box-shadow: 0px 5px 25px rgba(255,255,255,0.3);
+}
+
+/* CONTENEDOR */
+
+#books{
+
+    padding: 30px;
+
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(280px, 1fr)
+    );
+
+    gap: 30px;
+}
+
+/* TARJETAS */
+
+.card{
+
+    background: #ffe5ec;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.25);
+
+    border: 2px solid rgba(255,255,255,0.2);
+
+    backdrop-filter: blur(5px);
+}
+
+.card:hover{
+
+    transform: translateY(-10px) scale(1.02);
+
+    box-shadow: 0px 20px 30px rgba(0,0,0,0.35);
+}
+
+/* IMAGEN */
+
+.card img{
+
+    width: 100%;
+
+    height: 400px;
+
+    object-fit: cover;
+
+    background: #ddd;
+}
+
+/* CONTENIDO */
+
+.card-content{
+
+    padding: 20px;
+}
+
+/* TITULO LIBRO */
+
+.card h2{
+
+    color: #7b2cbf;
+
+    font-size: 28px;
+
+    margin-bottom: 15px;
+}
+
+/* TEXTO */
+
+.card p{
+
+    color: #222;
+
+    font-size: 17px;
+
+    margin: 10px 0;
+
+    line-height: 1.5;
+}
+
+/* CALIFICACION */
+
+.rating{
+
+    color: #2563eb;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+    .encabezado h1{
+
+        font-size: 36px;
+    }
+
+    #search{
+
+        width: 90%;
+    }
+
+    #books{
+
+        padding: 20px;
+    }
+}
